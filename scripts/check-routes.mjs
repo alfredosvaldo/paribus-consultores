@@ -39,4 +39,18 @@ assert.equal((await response("/robots.txt")).status, 200);
 assert.equal((await response("/sitemap.xml")).status, 200);
 assert.equal((await response("/es/opengraph-image")).status, 200);
 
+const jorgeShort = await response("/jorge-valverde", { redirect: "manual" });
+assert.equal(jorgeShort.status, 307);
+assert.equal(new URL(jorgeShort.headers.get("location"), base).pathname, "/en/jorge-valverde");
+const jorgeEs = await response("/es/jorge-valverde", { redirect: "manual" });
+assert.ok([307, 308].includes(jorgeEs.status));
+const jorge = await response("/en/jorge-valverde");
+assert.equal(jorge.status, 200);
+const jorgeHtml = await jorge.text();
+assert.match(jorgeHtml, /<meta name="robots" content="noindex, nofollow/);
+assert.match(jorgeHtml, /Economic complexity and local capabilities/i);
+assert.equal((await response("/jorge-valverde/CV_Valverde-Carbonell.pdf")).status, 200);
+assert.equal((await response("/jorge-valverde/Valverde-Carbonell_2026_Economic-Modelling.pdf")).status, 200);
+assert.doesNotMatch(await (await response("/sitemap.xml")).text(), /jorge-valverde/);
+
 console.log("Route and metadata checks passed.");

@@ -379,6 +379,13 @@ export const siteContent: Record<Locale, SiteContent> = {
       // Newest first. date is ISO (YYYY-MM-DD); href is optional (article URL or a PDF in public/news/).
       items: [
         {
+          date: "2026-11-27",
+          title: "Diario Financiero: La receta de la OCDE que Chile no debería seguir",
+          summary:
+            "En una columna de opinión, Jorge Valverde cuestiona la idea de fundir y refinar el cobre en Chile para capturar más valor: el grueso de la renta se genera en la mina, y el camino es hacia atrás, desarrollando aquí las capacidades que la minería hoy compra afuera.",
+          href: "https://www.df.cl/opinion/columnistas/la-receta-de-la-ocde-que-chile-no-deberia-seguir",
+        },
+        {
           date: "2026-11-03",
           title: "El estudio del OEP, citado en Radio Infinita",
           summary:
@@ -731,6 +738,13 @@ export const siteContent: Record<Locale, SiteContent> = {
       intro: "Publications, media appearances and updates from Paribus.",
       empty: "Our first news items are coming soon.",
       items: [
+        {
+          date: "2026-11-27",
+          title: "Diario Financiero: the OECD recipe Chile should not follow",
+          summary:
+            "In an opinion column, Jorge Valverde challenges the idea of smelting and refining copper in Chile to capture more value: most of the rent is generated at the mine, and the way forward is backwards, building at home the capabilities that mining currently buys abroad. Article in Spanish.",
+          href: "https://www.df.cl/opinion/columnistas/la-receta-de-la-ocde-que-chile-no-deberia-seguir",
+        },
         {
           date: "2026-11-03",
           title: "The OEP study, cited on Radio Infinita",

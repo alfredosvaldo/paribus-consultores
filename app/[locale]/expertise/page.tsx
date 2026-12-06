@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { RegionalAtlas } from "@/components/RegionalAtlas";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { isLocale, siteContent } from "@/content/site-content";
@@ -30,6 +31,7 @@ export default async function ExpertisePage({ params }: { params: Promise<{ loca
           <div className="practices-layout frame">
             <div className="section-heading"><h2>{locale === "es" ? "Cómo podemos ayudar" : "How we can help"}</h2></div>
             <div className="practice-list">
+              <RegionalAtlas locale={locale} placement="expertise" />
               {content.productAreas.areas.map((area) => (
                 <article className={`practice-area practice-area-${area.accent}`} key={area.title}>
                   <h3>{area.title}</h3>

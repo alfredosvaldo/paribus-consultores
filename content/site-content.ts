@@ -35,6 +35,28 @@ export type NewsItem = {
 
 export const contactEmail = "jvalverde@paribus.cl";
 
+export const PRODUCT_NAME = "Atlas Económico Regional";
+export const PRODUCT_LOGIN_URL = "https://atlas.oep-chile.com/";
+
+export const regionalAtlasCopy = {
+  es: {
+    label: "Nuevo",
+    tagline: "Conoce tu región en todas sus dimensiones: economía, inversión, sociedad y medio ambiente.",
+    description: "Explora la economía, la inversión y los permisos, la sociedad y el medio ambiente de cada región de Chile.",
+    login: "Ingresar",
+    contactPrompt: "¿Tu institución quiere acceso?",
+    contact: "Contáctanos",
+  },
+  en: {
+    label: "New",
+    tagline: "Get to know your region across every dimension: economy, investment, society and the environment.",
+    description: "Explore the economy, investment and permitting, society and the environment in each Chilean region.",
+    login: "Sign in",
+    contactPrompt: "Does your institution want access?",
+    contact: "Contact us",
+  },
+} satisfies Record<Locale, Record<string, string>>;
+
 export type SiteContent = {
   locale: Locale;
   metadata: { title: string; description: string; ogTitle: string };

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { HeroVideo } from "@/components/HeroVideo";
 import { PracticeIcon } from "@/components/PracticeIcon";
 import { PracticeVisual } from "@/components/PracticeVisual";
+import { RegionalAtlas } from "@/components/RegionalAtlas";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { contactEmail, isLocale, siteContent, type TeamMember } from "@/content/site-content";
@@ -85,6 +86,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <section className="hero" id="inicio" aria-labelledby="hero-title">
           <HeroVideo />
           <SiteHeader locale={content.locale} nav={content.nav} languageLabel={content.languageLabel} accessibility={content.accessibility} />
+          <div className="hero-product frame">
+            <RegionalAtlas locale={locale} placement="hero" />
+          </div>
           <div className="hero-content frame">
             <p className="descriptor">{content.hero.descriptor}</p>
             <h1 id="hero-title">{content.hero.title}</h1>

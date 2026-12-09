@@ -401,6 +401,13 @@ export const siteContent: Record<Locale, SiteContent> = {
       // Newest first. date is ISO (YYYY-MM-DD); href is optional (article URL or a PDF in public/news/).
       items: [
         {
+          date: "2026-12-09",
+          title: "CETEx (LSE): El proyecto de ley por El Niño, una oportunidad para pesquerías más resilientes",
+          summary:
+            "En un comentario para CETEx, de la London School of Economics, Sofía Aroca, junto a Wallis Greenslade y Franka Huhn, plantea que la flexibilización de las reglas de pesca ante El Niño costero debe proteger los peces juveniles y reproductores, apoyarse en pronósticos oceánicos y prever con anticipación el apoyo a los ingresos de las comunidades costeras. Artículo en inglés.",
+          href: "https://cetex.org/news/chiles-forthcoming-el-nino-bill-presents-an-opportunity-to-build-more-resilient-fisheries/",
+        },
+        {
           date: "2026-11-27",
           title: "Diario Financiero: La receta de la OCDE que Chile no debería seguir",
           summary:
@@ -760,6 +767,13 @@ export const siteContent: Record<Locale, SiteContent> = {
       intro: "Publications, media appearances and updates from Paribus.",
       empty: "Our first news items are coming soon.",
       items: [
+        {
+          date: "2026-12-09",
+          title: "CETEx (LSE): Chile's forthcoming El Niño bill presents an opportunity to build more resilient fisheries",
+          summary:
+            "In a commentary for CETEx at the London School of Economics, Sofía Aroca, with Wallis Greenslade and Franka Huhn, argues that more flexible fishing rules during El Niño emergencies should protect young fish and spawners, rely on ocean forecasts, and design income support for coastal communities in advance.",
+          href: "https://cetex.org/news/chiles-forthcoming-el-nino-bill-presents-an-opportunity-to-build-more-resilient-fisheries/",
+        },
         {
           date: "2026-11-27",
           title: "Diario Financiero: the OECD recipe Chile should not follow",

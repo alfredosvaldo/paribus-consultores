@@ -404,7 +404,7 @@ export const siteContent: Record<Locale, SiteContent> = {
           date: "2026-12-09",
           title: "CETEx (LSE): El proyecto de ley por El Niño, una oportunidad para pesquerías más resilientes",
           summary:
-            "En una columna para CETEx, de la London School of Economics, Sofía Aroca, junto a Wallis Greenslade y Franka Huhn, plantea que la flexibilización de las reglas de pesca ante El Niño costero debe proteger los peces juveniles y reproductores, apoyarse en pronósticos oceánicos y prever con anticipación el apoyo a los ingresos de las comunidades costeras. Artículo en inglés.",
+            "En un artículo para CETEx, de la London School of Economics, Sofía Aroca, junto a Wallis Greenslade y Franka Huhn, plantea que la flexibilización de las reglas de pesca ante El Niño costero debe proteger los peces juveniles y reproductores, apoyarse en pronósticos oceánicos y prever con anticipación el apoyo a los ingresos de las comunidades costeras. Artículo en inglés.",
           href: "https://cetex.org/news/chiles-forthcoming-el-nino-bill-presents-an-opportunity-to-build-more-resilient-fisheries/",
         },
         {

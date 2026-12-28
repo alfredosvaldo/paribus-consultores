@@ -401,6 +401,13 @@ export const siteContent: Record<Locale, SiteContent> = {
       // Newest first. date is ISO (YYYY-MM-DD); href is optional (article URL or a PDF in public/news/).
       items: [
         {
+          date: "2026-12-24",
+          title: "La Tercera: Los Bronces y su impacto en la agilización de permisos",
+          summary:
+            "En una columna de opinión, Jorge Valverde, director ejecutivo del Observatorio Económico de Permisos, sostiene que el caso Los Bronces muestra que el problema no fue la falta de exigencias previas, sino el cumplimiento posterior, y plantea tres condiciones para que las declaraciones juradas de la nueva Ley Marco de Autorizaciones Sectoriales funcionen: fiscalización efectiva, sanción oportuna y confianza según historial.",
+          href: "https://www.latercera.com/opinion/noticia/los-bronces-y-su-impacto-en-la-agilizacion-de-permisos/",
+        },
+        {
           date: "2026-12-09",
           title: "CETEx (LSE): El proyecto de ley por El Niño, una oportunidad para pesquerías más resilientes",
           summary:
@@ -767,6 +774,13 @@ export const siteContent: Record<Locale, SiteContent> = {
       intro: "Publications, media appearances and updates from Paribus.",
       empty: "Our first news items are coming soon.",
       items: [
+        {
+          date: "2026-12-24",
+          title: "La Tercera: Los Bronces and its impact on faster permitting",
+          summary:
+            "In an opinion column, Jorge Valverde, executive director of the Observatorio Económico de Permisos, argues that the Los Bronces case shows the problem was not a lack of upfront requirements but later compliance, and sets out three conditions for the sworn declarations under Chile's new Framework Law on Sectoral Authorisations to work: effective enforcement, timely sanctions and trust based on track record. Article in Spanish.",
+          href: "https://www.latercera.com/opinion/noticia/los-bronces-y-su-impacto-en-la-agilizacion-de-permisos/",
+        },
         {
           date: "2026-12-09",
           title: "CETEx (LSE): Chile's forthcoming El Niño bill presents an opportunity to build more resilient fisheries",

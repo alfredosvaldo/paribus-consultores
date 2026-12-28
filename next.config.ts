@@ -21,6 +21,8 @@ const nextConfig: NextConfig = {
         destination: "/es",
         permanent: true,
       },
+      { source: "/news", destination: "/es/news", permanent: true },
+      { source: "/expertise", destination: "/es/expertise", permanent: true },
       // Short link for Jorge's job applications; temporary so the target can move.
       { source: "/jorge-valverde", destination: "/en/jorge-valverde", permanent: false },
     ];

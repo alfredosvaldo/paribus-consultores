@@ -7,7 +7,7 @@ import { PracticeVisual } from "@/components/PracticeVisual";
 import { RegionalAtlas } from "@/components/RegionalAtlas";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { contactEmail, isLocale, siteContent, type TeamMember } from "@/content/site-content";
+import { contactEmail, isLocale, PRODUCT_LOGIN_URL, PRODUCT_NAME, siteContent, type TeamMember } from "@/content/site-content";
 import { configuredSiteUrl, isIndexable } from "@/lib/site-config";
 
 export async function generateMetadata({
@@ -148,9 +148,22 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "Organization",
+              "@type": "ProfessionalService",
+              "@id": `${configuredSiteUrl}/#organization`,
               name: "Paribus",
               url: `${configuredSiteUrl}/${locale}`,
+              logo: `${configuredSiteUrl}/icon`,
+              description: content.metadata.description,
+              email: contactEmail,
+              areaServed: { "@type": "Country", name: "Chile" },
+              address: { "@type": "PostalAddress", addressLocality: "Santiago", addressCountry: "CL" },
+              knowsAbout: content.practices.items.map((item) => item.title),
+              founder: { "@type": "Person", name: content.founder.name, jobTitle: content.founder.role },
+              member: content.associates.map((a) => ({ "@type": "Person", name: a.name, jobTitle: a.role })),
+              brand: [
+                { "@type": "Brand", name: "Observatorio Económico de Permisos (OEP)", url: "https://oep-chile.com" },
+                { "@type": "Brand", name: PRODUCT_NAME, url: PRODUCT_LOGIN_URL },
+              ],
             }).replace(/</g, "\\u003c"),
           }}
         />

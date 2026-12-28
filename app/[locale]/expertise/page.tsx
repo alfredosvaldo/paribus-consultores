@@ -4,11 +4,19 @@ import { RegionalAtlas } from "@/components/RegionalAtlas";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { isLocale, siteContent } from "@/content/site-content";
+import { isIndexable } from "@/lib/site-config";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
-  return { title: `${siteContent[locale].productAreas.title} | Paribus` };
+  const content = siteContent[locale];
+  return {
+    title: `${content.productAreas.title} | Paribus`,
+    description: content.productAreasIntro,
+    alternates: isIndexable
+      ? { canonical: `/${locale}/expertise`, languages: { es: "/es/expertise", en: "/en/expertise" } }
+      : undefined,
+  };
 }
 
 export default async function ExpertisePage({ params }: { params: Promise<{ locale: string }> }) {

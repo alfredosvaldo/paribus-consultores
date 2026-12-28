@@ -21,5 +21,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
       alternates: { languages: { es: `${siteUrl}/es/news`, en: `${siteUrl}/en/news` } },
     },
+    {
+      url: `${siteUrl}/${locale}/expertise`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+      alternates: { languages: { es: `${siteUrl}/es/expertise`, en: `${siteUrl}/en/expertise` } },
+    },
   ]);
 }

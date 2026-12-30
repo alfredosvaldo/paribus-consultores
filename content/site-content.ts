@@ -401,11 +401,25 @@ export const siteContent: Record<Locale, SiteContent> = {
       // Newest first. date is ISO (YYYY-MM-DD); href is optional (article URL or a PDF in public/news/).
       items: [
         {
+          date: "2026-12-29",
+          title: "El Mercurio: Los proyectos de inversión que inician su evaluación disminuyen, pese a montos récord de 2026",
+          summary:
+            "En Economía y Negocios, Jorge Valverde, fundador del Observatorio Económico de Permisos, advierte que la caída en el número de proyectos que ingresan al SEIA es preocupante, porque refleja un menor optimismo de los inversionistas sobre la economía y el marco regulatorio.",
+          href: "/news/2026-12-29-el-mercurio-ingreso-proyectos-seia.pdf",
+        },
+        {
           date: "2026-12-24",
           title: "La Tercera: Los Bronces y su impacto en la agilización de permisos",
           summary:
             "En una columna de opinión, Jorge Valverde, director ejecutivo del Observatorio Económico de Permisos, sostiene que el caso Los Bronces muestra que el problema no fue la falta de exigencias previas, sino el cumplimiento posterior, y plantea tres condiciones para que las declaraciones juradas de la nueva Ley Marco de Autorizaciones Sectoriales funcionen: fiscalización efectiva, sanción oportuna y confianza según historial.",
           href: "https://www.latercera.com/opinion/noticia/los-bronces-y-su-impacto-en-la-agilizacion-de-permisos/",
+        },
+        {
+          date: "2026-12-22",
+          title: "El Mercurio: Expertos ven impacto acotado en crecimiento por la paralización de Los Bronces",
+          summary:
+            "En la cobertura de Economía y Negocios sobre la paralización temporal de Los Bronces, Jorge Valverde estima que un mes detenida implicaría unos US$ 184 millones en cobre no producido y cerca de US$ 60 millones menos de recaudación fiscal.",
+          href: "/news/2026-12-22-el-mercurio-los-bronces-inversion-record.pdf",
         },
         {
           date: "2026-12-09",
@@ -775,11 +789,25 @@ export const siteContent: Record<Locale, SiteContent> = {
       empty: "Our first news items are coming soon.",
       items: [
         {
+          date: "2026-12-29",
+          title: "El Mercurio: fewer investment projects enter assessment, despite record amounts in 2026",
+          summary:
+            "In Economía y Negocios, Jorge Valverde, founder of the Observatorio Económico de Permisos, warns that the falling number of projects entering the environmental assessment system is worrying, as it reflects weaker investor optimism about the economy and the regulatory framework. Article in Spanish.",
+          href: "/news/2026-12-29-el-mercurio-ingreso-proyectos-seia.pdf",
+        },
+        {
           date: "2026-12-24",
           title: "La Tercera: Los Bronces and its impact on faster permitting",
           summary:
             "In an opinion column, Jorge Valverde, executive director of the Observatorio Económico de Permisos, argues that the Los Bronces case shows the problem was not a lack of upfront requirements but later compliance, and sets out three conditions for the sworn declarations under Chile's new Framework Law on Sectoral Authorisations to work: effective enforcement, timely sanctions and trust based on track record. Article in Spanish.",
           href: "https://www.latercera.com/opinion/noticia/los-bronces-y-su-impacto-en-la-agilizacion-de-permisos/",
+        },
+        {
+          date: "2026-12-22",
+          title: "El Mercurio: experts see a limited growth impact from the Los Bronces shutdown",
+          summary:
+            "In Economía y Negocios coverage of the temporary shutdown of Los Bronces, Jorge Valverde estimates that a month-long halt would mean some US$ 184 million in unproduced copper and about US$ 60 million less in tax revenue. Article in Spanish.",
+          href: "/news/2026-12-22-el-mercurio-los-bronces-inversion-record.pdf",
         },
         {
           date: "2026-12-09",

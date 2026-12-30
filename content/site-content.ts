@@ -178,10 +178,10 @@ export const siteContent: Record<Locale, SiteContent> = {
     productAreas: {
       title: "Áreas de expertise y productos",
       areas: [
-        { title: "Regulación y Políticas Públicas", accent: "yellow", products: ["Regulatory Impact Assessment", "Regulatory Strategy", "Policy Benchmark", "Investment at Risk Review", "Position Paper Técnico", "Regulatory Due Diligence", "Permitting & Invest Readiness", "FNE Transaction Readiness", "Digital Governance Readiness"] },
-        { title: "Análisis Económico", accent: "green", products: ["Country & Macro Outlook", "Market Modelling & Forecast", "Sector Competitiveness Review", "Fiscal Impact Assessment", "Cost-Benefit Analysis", "Natural Capital & Risk Review"] },
-        { title: "Minería y minerales críticos", accent: "cyan", products: ["Mining Fiscal Regime Review", "Mineral Market Outlook", "Critical Minerals Strategy", "Mining Value Chain Review", "Mining Project Appraisal"] },
-        { title: "Tributación y valorización", accent: "magenta", products: ["Transfer Pricing Valuation", "Tax Valuation", "Property Tax Appraisal", "Tax Impact Report"] },
+        { title: "Regulación y Políticas Públicas", accent: "yellow", products: ["Evaluación de impacto regulatorio", "Estrategia regulatoria", "Benchmark de políticas públicas", "Revisión de inversión en riesgo", "Position paper técnico", "Due diligence regulatoria", "Preparación para permisos e inversión", "Preparación de operaciones ante la FNE", "Preparación en gobernanza digital"] },
+        { title: "Análisis Económico", accent: "green", products: ["Perspectiva macroeconómica y país", "Modelación y proyección de mercados", "Revisión de competitividad sectorial", "Evaluación de impacto fiscal", "Análisis costo-beneficio", "Revisión de capital natural y riesgos"] },
+        { title: "Minería y minerales críticos", accent: "cyan", products: ["Revisión del régimen fiscal minero", "Perspectiva de mercados de minerales", "Estrategia de minerales críticos", "Revisión de la cadena de valor minera", "Evaluación de proyectos mineros"] },
+        { title: "Tributación y valorización", accent: "magenta", products: ["Valorización para precios de transferencia", "Valorización tributaria", "Tasación para impuesto territorial", "Informe de impacto tributario"] },
       ],
     },
     productAreasIntro: "Conectamos nuestras áreas de expertise con soluciones concretas para decisiones económicas, financieras y regulatorias complejas.",
